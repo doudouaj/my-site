@@ -109,6 +109,12 @@
     margin-bottom: 2px;
   }
 
+  /* 「我做过的三件事」列表项左右留白，避免窄屏时贴边 */
+  #work ul {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
   .tags {
     display: flex;
     flex-wrap: wrap;
@@ -135,6 +141,16 @@
 
   .contact a:hover,
   .contact a:active {
+    color: #7c3e22;
+  }
+
+  /* 友情链接 */
+  #friends a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  #friends a:hover {
     color: #7c3e22;
   }
 
@@ -202,6 +218,11 @@
       <h2>怎么联系我</h2>
       <p>邮箱：<a href="mailto:yourname@example.com">yourname@example.com</a></p>
       <p>微信 / Telegram：your-handle（占位）</p>
+    </section>
+
+    <section id="friends">
+      <h2>友情链接</h2>
+      <p><a href="#">朋友A</a> · <a href="#">朋友B</a> · <a href="#">朋友C</a></p>
     </section>
 
     <footer>
