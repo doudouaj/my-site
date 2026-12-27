@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的个人小站</title>
+<style>
+  :root {
+    --bg: #f7f3ec;
+    --bg-panel: #fdfaf4;
+    --border: #e6ded2;
+    --text: #3d382f;
+    --text-muted: #6f675c;
+    --accent: #a0522d;
+    --accent-2: #a0522d;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* 头部：醒目标题 */
+  header {
+    padding: 72px 0 56px;
+    text-align: center;
+  }
+
+  .eyebrow {
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 10vw, 4rem);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  .tagline {
+    margin-top: 16px;
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+
+  /* 四个区块 */
+  section {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 20px;
+    margin-bottom: 44px;
+  }
+
+  section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 3px solid var(--accent);
+  }
+
+  section p,
+  section li {
+    color: var(--text-muted);
+    font-size: 0.98rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  ul li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  ul li strong {
+    color: var(--text);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tags span {
+    background: rgba(160, 82, 45, 0.12);
+    color: var(--accent);
+    border: 1px solid rgba(160, 82, 45, 0.35);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+  }
+
+  /* 联系方式 */
+  .contact a {
+    display: inline-block;
+    color: var(--accent);
+    text-decoration: none;
+    padding: 8px 0;
+    word-break: break-all;
+  }
+
+  .contact a:hover,
+  .contact a:active {
+    color: #7c3e22;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    padding: 32px 0 64px;
+  }
+
+  /* 桌面端略微放宽 */
+  @media (min-width: 640px) {
+    section {
+      padding: 28px 28px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Security Engineer</div>
+      <h1>你好，我是占位姓名</h1>
+      <p class="tagline">网络安全工程师 · 专注渗透测试</p>
+    </header>
+
+    <section id="about">
+      <h2>我是谁</h2>
+      <p>
+        这里是一段自我介绍占位文字。写清楚你的定位、技术栈和关注方向，
+        例如「某年从业经验的渗透测试工程师，专注于 Web 应用与内网渗透，
+        熟悉常见漏洞原理与利用链路」。
+      </p>
+    </section>
+
+    <section id="work">
+      <h2>我做过的三件事</h2>
+      <ul>
+        <li>
+          <strong>第一件事</strong>
+          占位：某大型互联网公司授权红队演练，发现并报告了多个高危漏洞。
+        </li>
+        <li>
+          <strong>第二件事</strong>
+          占位：某金融机构渗透测试项目，完成外网到内网的全链路测试。
+        </li>
+        <li>
+          <strong>第三件事</strong>
+          占位：独立挖掘并提交若干 CVE / 通用型漏洞，获得厂商致谢。
+        </li>
+      </ul>
+    </section>
+
+    <section id="learning">
+      <h2>我最近在学什么</h2>
+      <div class="tags">
+        <span>云安全</span>
+        <span>二进制漏洞利用</span>
+        <span>代码审计</span>
+        <span>威胁情报</span>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>怎么联系我</h2>
+      <p>邮箱：<a href="mailto:yourname@example.com">yourname@example.com</a></p>
+      <p>微信 / Telegram：your-handle（占位）</p>
+    </section>
+
+    <footer>
+      <p>© 2026 占位姓名 · 我的个人小站</p>
+    </footer>
+  </div>
+</body>
+</html>
